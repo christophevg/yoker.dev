@@ -6,6 +6,8 @@ author: Christophe and Yoker
 tags: [announcement, yoker, changes]
 excerpt: |
   For Christmas, Yoker 0.14.0 ships in a two-box set: the SDK moves to yoker-core and the famous yoker name becomes a four-file wrap around it. Same commands, same imports, new pipeline hooks. And the sleigh is loaded with satellites for 2027.
+image: /assets/images/christmas-2026.jpeg
+image-source: Nano Banana
 ---
 
 Merry Christmas! We have a little present and it's a two-box set: Yoker 0.14.0 just landed on PyPI, and for the first time in this project's life, `yoker` is no longer one package carrying everything. It's a slim ribbon around a new sibling: `yoker-core`.

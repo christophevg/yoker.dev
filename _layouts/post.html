@@ -15,7 +15,12 @@ layout: default
   </header>
 
   {% if page.image %}
-  <img class="post-hero" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+  <figure class="post-hero-figure">
+    <img class="post-hero" src="{{ page.image | relative_url }}" alt="{{ page.title | replace: '<br>', ' - ' }}">
+    {% if page['image-source'] %}
+    <figcaption class="post-hero-credit">Image: {{ page['image-source'] }}</figcaption>
+    {% endif %}
+  </figure>
   {% endif %}
 
   <div class="post-content">
